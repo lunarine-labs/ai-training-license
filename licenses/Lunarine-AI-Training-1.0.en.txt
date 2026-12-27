@@ -1,0 +1,166 @@
+Lunarine AI Training License 1.0
+LicenseRef-Lunarine-AI-Training-1.0
+English translation for reference. The Chinese text controls.
+
+1. Scope and grant
+
+1.1 The “Work” comprises the portions of code, documentation, data and other material
+    that the rights holder expressly offers under this License and has authority to
+    license. The accompanying copyright or licensing notice identifies the rights holder
+    and the covered material. Separately licensed third-party material remains subject to
+    its own terms.
+
+1.2 Subject to this License, the rights holder grants every person and organization
+    worldwide, royalty-free, nonexclusive permission under the copyright and related
+    database rights it holds, for the duration of those rights. You may download, run,
+    study, copy, modify, combine, display, publish, distribute and sell the Work, and
+    sublicense it within the scope of this grant. Both commercial and noncommercial uses
+    are permitted.
+
+1.3 Open model projects worldwide may download and use the Work for the activities in
+    Section 3, including data preparation, training and evaluation. Section 4 excludes
+    specific uses for closed models based outside mainland China. Section 5 preserves
+    ordinary use of AI tools.
+
+2. Classification by model version
+
+2.1 An “open model” is a version of an AI model that satisfies both conditions below.
+
+    a. Anyone can obtain the version and may use, study, modify, further train and share
+       it, with or without changes, for any purpose, including commercial use.
+    b. The public can obtain the materials needed to modify the version in practice.
+       Where applicable, these include the architecture, weights or equivalent
+       parameters, training and inference source code, key configurations and enough
+       information to understand the sources, selection and processing of training data.
+       Raw data that cannot lawfully be disclosed need not be published.
+
+A model meeting the Open Source Initiative’s Open Source AI Definition 1.0 qualifies. API
+access, free chat, a paper or weights alone do not suffice. A model that does not meet
+these conditions is a “closed model”. Section 6 addresses versions under open
+development.
+
+2.2 A version is “based outside mainland China” if at least one party with substantive
+    decision-making authority over its development direction or actual operation is based
+    outside mainland China. Use the principal place of effective management for an
+    organization and habitual residence for an independent individual. Nationality, the
+    downloader’s location, server location and trademark registration alone do not
+    determine status.
+
+2.3 Include commissioning parties and controlling parties with such authority. Exclude
+    parties providing only general computing resources, hosting, transmission, labeling
+    or similar services without that authority. Assess each version, branch and use
+    separately. One organization can have both open and closed models.
+
+3. Model activities covered
+
+3.1 Training includes pretraining, continued training, post-training, fine-tuning,
+    reinforcement learning and any other process that uses the Work to update model
+    parameters or learned behavior.
+
+3.2 Distillation includes training or improving a student model using answers, labels,
+    distributions, features or other signals from a teacher model. For training and
+    distillation, assess the model to be trained or improved.
+
+3.3 Evaluation includes using the Work as questions, benchmarks, reference answers,
+    scoring criteria or test environments to measure, compare, select or validate models
+    for capability, performance or safety. Assess the model under evaluation whether or
+    not its parameters are updated.
+
+4. Restrictions for closed models based outside mainland China
+
+4.1 This License grants no permission to use the Work, directly or on another party’s
+    behalf, for training, fine-tuning, distillation or evaluation of a closed model based
+    outside mainland China. This exclusion also covers collecting, downloading, crawling,
+    organizing, labeling or processing the Work specifically for such purposes, and
+    making training sets, synthetic samples, embeddings, benchmarks or other intermediate
+    material for those purposes. The rights holder reserves the relevant text and data
+    mining rights for those uses.
+
+4.2 You may not evade Section 4.1 by commissioning, subcontracting, mirroring,
+    sublicensing or changing formats. You may not specifically supply the Work or
+    intermediate material made for such uses knowing that the recipient will use it for
+    those restricted activities. Publishing the Work in accordance with this License does
+    not by itself constitute such targeted supply.
+
+4.3 If several models are involved, apply this section separately to each version to be
+    trained, improved or evaluated. Permission for an open model does not extend to a
+    closed model based outside mainland China in the same process. Section 4.1 does not
+    restrict closed models whose development and operation are substantively directed
+    solely by parties based in mainland China.
+
+5. Ordinary use of AI tools
+
+5.1 Anyone may choose open or closed AI tools from any location for their own tasks,
+    including reading, translating, searching, explaining, debugging or revising the
+    Work, writing tests for it and checking that their software runs correctly. A service
+    provider may carry out the inference, transmission and temporary processing necessary
+    to fulfill that request.
+
+5.2 This permission does not authorize a provider or anyone else to reuse material from
+    the Work in requests, responses or retained copies for activities excluded by Section
+    4. Checking a program with AI is tool use. Scoring a model with the program is model
+    evaluation. Calling a tool cannot serve as a pretext for restricted training or
+    evaluation.
+
+6. Open models under development
+
+6.1 This section applies only to versions under development that are not yet open and
+    would otherwise fall under Section 4. Developers may use the Work for Section 3
+    activities before publication if, before first using the Work for that version, they
+    record a verifiable release plan identifying the version, materials to be released,
+    license terms and release date. No registration with the rights holder is required.
+
+6.2 Developers must meet Section 2.1 for the version on the planned schedule. The
+    deadline may be no later than the earliest of the following events.
+
+    a. First offering the version or a service using it outside the development team.
+    b. First use for a purpose other than research and development.
+    c. The end of 90 days after completion of training for that version.
+
+People engaged solely to participate in development count as members of the team. Merely
+renaming the version, copying a branch or revising a plan does not restart the deadline.
+
+6.3 If the plan is abandoned, the deadline is missed or development shifts to a closed
+    branch based outside mainland China, use of the Work under this section must stop
+    immediately. Materials and interim results prepared for that activity may not be
+    redirected to uses excluded by Section 4. A statement that the model might be opened
+    someday does not qualify. A published version meeting Section 2.1 and compliant uses
+    of it retain permission despite changes in another branch.
+
+7. Distribution and boundaries
+
+7.1 When providing the Work or substantial portions of it to others, include the
+    applicable copyright notices and this License in full. No sublicense may grant rights
+    excluded by Section 4. You may choose separate terms for your independently created
+    portions.
+
+7.2 Compliant training alone does not require the weights, outputs or independent results
+    to use this License. It continues to govern any substantial protected portion of the
+    Work they contain. A version required to be open under Section 6 must meet Section
+    2.1 but need not adopt this License for the model.
+
+7.3 This License grants no rights in trademarks, patents, personal information or other
+    third-party rights. It does not restrict conduct lawful without permission or revoke
+    rights already obtained for other versions or through independent agreements. Uses
+    beyond this grant need another lawful basis.
+
+8. Noncompliance, warranties and liability
+
+8.1 Noncompliant uses fall outside this grant. The user must stop the violation and
+    remedy consequences that can be corrected. A compliant recipient retains its
+    independent license despite a violation by another party.
+
+8.2 To the extent permitted by applicable law, the Work is supplied as is. The rights
+    holder gives no warranty against defects or infringement, or of suitability for any
+    particular purpose, and accepts no liability for losses arising from use or inability
+    to use the Work. Mandatory liabilities remain unaffected.
+
+9. Text and versions
+
+9.1 The Chinese text controls. Translations are for reference. New versions do not
+    automatically replace the version selected.
+
+9.2 The author of the license text permits anyone to copy, translate and publish the text
+    or apply it to their own works. If you change the terms, use a different name and
+    identifier and clearly describe the changes. This permission concerns the license
+    text alone and does not change rights in the Work.
